@@ -1,0 +1,11 @@
+[Unit]
+Description=SSH Agent
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ssh-agent -a %t/ssh/agent.sock
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

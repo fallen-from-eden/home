@@ -1,0 +1,22 @@
+[user]
+	name = Eden
+	email = ffeden@pm.me
+	signingkey = F5E75994F5408EBB
+
+[core]
+	editor = vi +'set cc=72'
+	excludesfile = ~/.gitignore.global
+	autocrlf = input
+	whitespace = -trailing-space
+
+[grep]
+	extendedRegexp = true
+
+[init]
+	defaultBranch = main
+
+[include]
+	path = ~/.gitconfig.aliases
+	path = ~/.gitconfig.local
+[commit]
+	gpgsign = true

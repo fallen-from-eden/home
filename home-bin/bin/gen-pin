@@ -1,0 +1,16 @@
+#!/bin/sh
+
+case "$1" in
+	''|*[!0-9]*) exit 1 ;;
+esac
+
+length=${1:-4}
+
+exec awk -v len="$length" 'BEGIN {
+    srand()
+    pin = ""
+    for (i = 0; i < len; i++) {
+        pin = pin int(rand() * 10)
+    }
+    print pin
+}'
